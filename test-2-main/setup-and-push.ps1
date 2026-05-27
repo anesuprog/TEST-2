@@ -11,11 +11,11 @@
 # with -GitHubUser / -RepoName / -Visibility if you ever reuse this script.
 # ============================================================================
 param(
-    [string]$GitHubUser = "BenNyaruz",
+    [string]$GitHubUser = "Anesu",
     [string]$RepoName   = "customers-app",
     [string]$Visibility = "public",
-    [string]$UserName   = "Benjamin Kudzai Nyaruviro",
-    [string]$UserEmail  = "bennyaruviro@gmail.com"
+    [string]$UserName   = "anesu",
+    [string]$UserEmail  = "chiparaushapraise@gmail.com"
 )
 
 $ErrorActionPreference = "Stop"
