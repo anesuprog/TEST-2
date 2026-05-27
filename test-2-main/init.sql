@@ -1,8 +1,8 @@
 -- ----------------------------------------------------------------------------
 -- init.sql
--- Author: Benjamin Kudzai Nyaruviro (BenNyaruz)
+-- Author: Anesu Chiparausha
 -- Cloud Application Development - Practical Test 2
--- Repository: https://github.com/BenNyaruz/customers-app
+-- Repository: https://github.com/anesuprog/customers-app
 --
 -- Creates the customers table referenced by customers.php and seeds it with
 -- a handful of rows so the table renders something meaningful in the browser.
