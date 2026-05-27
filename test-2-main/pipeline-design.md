@@ -1,6 +1,6 @@
 # CI/CD Pipeline Design
 
-**Author:** Benjamin Kudzai Nyaruviro ([@BenNyaruz](https://github.com/BenNyaruz))
+**Author:** Anesu ([@anesuprog](https://github.com/anesuprog))
 **Module:** Cloud Application Development
 **Task:** Practical Test 2 - Question 2
 
