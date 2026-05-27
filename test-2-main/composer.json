@@ -1,14 +1,14 @@
 {
-  "name": "bennyaruz/customers-app",
+  "name": "anesu/customers-app",
   "description": "Cloud Application Development - Practical Test 2: PHP/PDO customer list",
   "type": "project",
   "license": "MIT",
   "homepage": "https://github.com/BenNyaruz/customers-app",
   "authors": [
     {
-      "name":     "Benjamin Kudzai Nyaruviro",
-      "email":    "bennyaruviro@gmail.com",
-      "homepage": "https://github.com/BenNyaruz",
+      "name":     "Anesu",
+      "email":    "chiparaushapraise@gmail.com",
+      "homepage": "https://github.com/anesuprog",
       "role":     "Developer"
     }
   ],
