@@ -4,9 +4,9 @@ declare(strict_types=1);
 /**
  * customers.php
  *
- * Author : Benjamin Kudzai Nyaruviro (BenNyaruz)
- * GitHub : https://github.com/BenNyaruz
- * Email  : bennyaruviro@gmail.com
+ * Author : Anesu
+ * GitHub : https://github.com/anesuprog
+ * Email  : chiparaushapraise@gmail.com
  * Module : Cloud Application Development
  * Task   : Practical Test 2 - Question 1
  *
